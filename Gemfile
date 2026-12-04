@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
-gem 'sinatra', '~> 1.4.5'
-gem 'rake', '~> 10.3.2'
+gem 'sinatra', '~> 4.2.0'
+gem 'rake', '~> 12.3.3'
 
 gem 'sass', '~> 3.4.6'
 
